@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zij — Samarqand osmoni</title>
+<meta name="description" content="Samarqand ustidagi yulduzli osmon: kechani va soatni tanlang, yulduzlarning nomi qayerdan kelganini biling.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23183a86'/%3E%3Cpath d='M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z' fill='%23f6d98b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="mark" href="#osmon">Zij</a><nav aria-label="Asosiy"><a href="#nomlar">Yulduz nomlari</a><a href="#rasadxona">Rasadxona</a></nav></header>
+<main>
+<section id="osmon" class="sky">
+  <div class="intro">
+    <h1>Samarqand ustidagi osmon</h1>
+    <p>Kechani va soatni tanlang. Xarita o‘sha paytda boshingiz uzra turgan yorqin yulduzlarni ko‘rsatadi.</p>
+    <div class="controls">
+      <label for="day">Kecha</label><input id="day" type="date" min="1900-01-01" max="2100-12-31">
+      <label for="time">Soat <output id="clock" for="time"></output></label><input id="time" type="range" min="1080" max="1800" step="5" value="1290">
+    </div>
+    <div class="reading" aria-live="polite"><h2 id="sname"></h2><p id="spos"></p><p id="snote"></p></div>
+  </div>
+  <figure><canvas id="chart" role="img" aria-label="Samarqand osmoni xaritasi. Yulduzlar ro‘yxati quyida matn ko‘rinishida ham bor."></canvas>
+  <figcaption>Chekka doira — ufq, markaz — tepangiz. Sharq chapda, chunki xaritaga pastdan yuqoriga qaraladi.</figcaption></figure>
+</section>
+<section id="nomlar" class="names"><h2>Yulduzlarning nomi nima deydi</h2>
+<p class="lead">Ko‘p yulduzlar bugun ham arabcha nomi bilan ataladi. Birini bossangiz, xaritada belgilanadi.</p><ul id="list"></ul></section>
+<section id="rasadxona" class="obs"><div><h2>Teleskopsiz rasadxona</h2>
+<p>Ulug‘bek XV asrning 20-yillarida Samarqandda rasadxona qurdirdi. Uning asosiy asbobi radiusi 40 metrcha bo‘lgan ulkan yoy edi: bir qismi tepalikka o‘yilgan, qolgani bino ichida ko‘tarilgan.</p>
+<p>Kuzatuvlar natijasi «Ziji jadidi Ko‘ragoniy» jadvallariga kirdi. Bu sayt nomini shu asardan olgan.</p></div>
+<dl><div><dt>1018</dt><dd>yulduzning o‘rni yozilgan jadval</dd></div><div><dt>1437</dt><dd>jadval tugallangan yil</dd></div><div><dt>1908</dt><dd>Vasiliy Vyatkin rasadxona qoldiqlarini topgan yil</dd></div></dl></section>
+</main>
+<footer>Hisob Samarqand uchun (39,65° sh. k., 66,96° shq. u.), UTC+5. Sayyoralar va Oy ko‘rsatilmaydi.</footer>
+<script src="sky.js"></script><script src="app.js"></script>
+</body></html>

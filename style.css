@@ -1,0 +1,25 @@
+:root{--lapis:#183a86;--deep:#0f2761;--tile:#7fd6d0;--gold:#f6d98b;--milk:#f4f7fb;--ink:#14244d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--lapis);color:var(--milk);font:400 1.125rem/1.55 "Alegreya Sans",Candara,sans-serif}
+h1,h2,.mark,dt{font-family:Alegreya,Constantia,serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:1.25rem clamp(1rem,5vw,5rem)}
+.mark{font-size:2rem;text-decoration:none;color:var(--gold)}nav{display:flex;gap:1.5rem}nav a{text-underline-offset:.3em}
+.sky{display:grid;grid-template-columns:minmax(18rem,25rem) minmax(0,1fr);gap:clamp(1.5rem,5vw,5rem);align-items:center;padding:1rem clamp(1rem,5vw,5rem) 4rem}
+h1{font-size:clamp(2.6rem,5vw,4.25rem)}.intro>p{max-width:34ch}
+.controls{display:grid;gap:.4rem;margin:1.5rem 0}.controls label{font-weight:700}.controls output{color:var(--gold);font-variant-numeric:tabular-nums}
+input[type=date]{font:inherit;color:var(--milk);background:var(--deep);border:1px solid var(--tile);padding:.5rem .7rem;margin-bottom:.6rem;color-scheme:dark;width:100%}
+input[type=range]{width:100%;height:2rem;accent-color:var(--gold)}
+.reading{min-height:9.5rem}.reading h2{font-size:1.7rem;color:var(--gold)}.reading p{margin:.35rem 0}
+figure{margin:0;justify-self:center;width:min(100%,82vh)}canvas{display:block;width:100%;aspect-ratio:1;cursor:pointer}
+figcaption{font-size:1rem;text-align:center;color:#d3def5;max-width:48ch;margin:.5rem auto 0}
+.names{background:var(--milk);color:var(--ink);padding:4.5rem clamp(1rem,5vw,5rem)}.names h2,.obs h2{font-size:clamp(2rem,4vw,3rem)}.lead{max-width:55ch}
+#list{list-style:none;margin:2rem 0 0;padding:0;columns:20rem;column-gap:3rem}#list li{break-inside:avoid}
+#list button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:block;padding:.8rem 0;border-bottom:1px solid #b7c5df}
+#list button:hover b,#list button[aria-pressed=true] b{background:var(--gold)}#list button:focus-visible{outline:3px solid var(--lapis)}
+#list b{font:700 1.35rem Alegreya,Constantia,serif;margin-right:.5rem}#list span{display:block}
+.obs{background:var(--tile);color:var(--ink);padding:4.5rem clamp(1rem,5vw,5rem);display:grid;grid-template-columns:1.2fr 1fr;gap:3rem}.obs p{max-width:58ch}
+dl{margin:0;display:grid;gap:1.2rem;align-content:center}dt{font-size:3rem}dd{margin:0}
+footer{padding:2rem clamp(1rem,5vw,5rem)}
+@media(max-width:820px){.sky,.obs{grid-template-columns:minmax(0,1fr)}.reading{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
